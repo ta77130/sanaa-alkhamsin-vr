@@ -1,0 +1,8 @@
+{
+  "name": "Sanaa Al Khamsin VR",
+  "short_name": "Sanaa VR",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/index.html",
+  "spatial": true
+}
