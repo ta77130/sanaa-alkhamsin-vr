@@ -4,7 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanaa Al Khamsin VR</title>
+<link rel="manifest" href="manifest.json">
 <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "@webspatial/core-sdk": "https://cdn.jsdelivr.net/npm/@webspatial/core-sdk@1.0.0/dist/webspatial-core-sdk.js"
+  }
+}
+</script>
+<script type="module">
+  import { WebSpatial } from "@webspatial/core-sdk";
+  window.WebSpatial = WebSpatial;
+  WebSpatial.enableSpatial();
+</script>
 <script src="spatial.js"></script>
 </head>
 <body>
