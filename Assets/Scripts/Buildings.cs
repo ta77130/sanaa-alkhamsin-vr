@@ -1,11 +1,18 @@
 using UnityEngine;
-using Unity.XR.PICO;
+using Unity.XR.PXR;
 
 public class Buildings : MonoBehaviour
 {
     void Start()
     {
-        Debug.Log("Sanaa street buildings for PICO 4 headset");
-        Debug.Log("Historic Sanaa buildings with PICO XR interaction");
+        PXR_Plugin.Boundary.GetBoundaryDimensions(out Vector3 size);
+        Debug.Log("Sanaa historic buildings in PICO boundary: " + size);
+        PXR_Plugin.System.GetDeviceName();
+    }
+
+    void Update()
+    {
+        bool connected = PXR_Input.IsControllerConnected(PXR_Input.Controller.RightController);
+        Debug.Log("PICO controller connected: " + connected);
     }
 }
