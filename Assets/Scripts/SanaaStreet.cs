@@ -1,18 +1,18 @@
 using UnityEngine;
 using Unity.XR.PXR;
 
-public class SanaaStreet : MonoBehaviour
+public class Buildings : MonoBehaviour
 {
     void Start()
     {
-        string device = PXR_Plugin.System.GetDeviceName();
-        Debug.Log("Sanaa Al Khamsin Street on PICO device: " + device);
-        PXR_Plugin.Render.SetEyeBufferWidth(1920);
+        PXR_Plugin.Boundary.GetBoundaryDimensions(out Vector3 size);
+        Debug.Log("Sanaa historic buildings in PICO boundary: " + size);
+        PXR_Plugin.System.GetDeviceName();
     }
 
     void Update()
     {
-        PXR_Input.GetControllerPredictRotation(PXR_Input.Controller.LeftController, 0.05f, out Quaternion rot);
-        Debug.Log("PICO controller rotation: " + rot);
+        bool connected = PXR_Input.IsControllerConnected(PXR_Input.Controller.RightController);
+        Debug.Log("PICO controller connected: " + connected);
     }
 }
