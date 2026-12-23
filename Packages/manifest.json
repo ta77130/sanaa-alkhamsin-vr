@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "com.unity.xr.pico": "2.5.0",
+    "com.unity.xr.interaction.toolkit": "2.5.0"
+  }
+}
