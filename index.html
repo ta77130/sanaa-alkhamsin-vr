@@ -2,6 +2,13 @@
 <html><head><meta charset="utf-8">
 <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@webspatial/core-sdk@latest/dist/webspatial.js"></script>
+  <script src="spatial.js"></script>
+<script>
+  if (window.WebSpatial) {
+    const pico = new window.WebSpatial();
+    pico.enableSpatial();
+  }
+</script>
 </head><body><a-scene>
 <a-sky color="#87CEEB"></a-sky>
 <a-plane position="0 0 -10" rotation="-90 0 0" width="40" height="40" color="#C2B280"></a-plane>
