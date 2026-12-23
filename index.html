@@ -1,23 +1,18 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8">
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanaa Al Khamsin VR</title>
 <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@webspatial/core-sdk@latest/dist/webspatial.js"></script>
-  <script src="spatial.js"></script>
-<script>
-  if (window.WebSpatial) {
-    const pico = new window.WebSpatial();
-    pico.enableSpatial();
-  }
-</script>
-</head><body><a-scene>
-<a-sky color="#87CEEB"></a-sky>
-<a-plane position="0 0 -10" rotation="-90 0 0" width="40" height="40" color="#C2B280"></a-plane>
-<a-plane position="0 0.01 -10" rotation="-90 0 0" width="8" height="40" color="#333"></a-plane>
-<a-box position="0 0.03 -4" width="0.2" height="0.02" depth="2" color="#FFF"></a-box>
-<a-box position="0 0.03 -8" width="0.2" height="0.02" depth="2" color="#FFF"></a-box>
-<a-box position="-8 3 -8" width="4" height="6" depth="4" color="#D2B48C"></a-box>
-<a-box position="8 3 -8" width="4" height="6" depth="4" color="#C19A6B"></a-box>
-<a-box position="-2 0.4 -6" width="1.6" height="0.6" depth="3" color="#F00"></a-box>
-<a-box position="2 0.4 -10" width="1.6" height="0.6" depth="3" color="#FFF"></a-box>
-<a-text value="Al Khamsin" position="-1.2 5 -8" color="#000"></a-text>
-</a-scene></body></html>
+<script src="spatial.js"></script>
+</head>
+<body>
+<a-scene webxr="optionalFeatures: local-floor, bounded-floor, hand-tracking">
+  <a-sky color="#87CEEB"></a-sky>
+  <a-box class="clickable" position="0 1.5 -3" rotation="0 45 0" color="#8B5A2B" depth="1" height="2" width="2"></a-box>
+  <a-text value="Sanaa Al Khamsin VR" position="-1.5 3 -3" color="#000"></a-text>
+  <a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#D2B48C"></a-plane>
+</a-scene>
+</body>
+</html>
